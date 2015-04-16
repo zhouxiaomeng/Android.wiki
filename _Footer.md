@@ -36,3 +36,5 @@ FragmentTransation  //对Fragment进行添加，移除，替换的动作
 警告: 你只能在activity保存它的状态(当用户离开activity)之前使用commit()提交事务.
 
 如果你试图在那个点之后提交, 会抛出一个异常.这是因为如果activity需要被恢复, 提交之后的状态可能会丢失.对于你觉得可以丢失提交的状况, 使用 commitAllowingStateLoss().
+
+http://blog.csdn.net/xyz_lmn/article/details/6927763
