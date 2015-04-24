@@ -1,6 +1,6 @@
 在ListView中嵌套ViewPager
 http://www.cnblogs.com/gaoteng/p/4162749.html
-LayoutInflater
+LayoutInflater:http://www.open-open.com/lib/view/open1328837587484.html
 作用： 
 1、对于一个没有被载入或者想要动态载入的界面, 都需要使用inflate来载入. 
 
