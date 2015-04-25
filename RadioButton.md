@@ -13,7 +13,7 @@ android:state_checked="true"
 android:drawable="@drawable/tabswitcher_short" />
 </selector> 
 
-2.在布局文件中设置
+在布局文件中设置
 <RadioGroup
 ...
 >
@@ -24,7 +24,7 @@ android:background="@drawable/radio"
 />
 </RadioGroup>
 
-3.在java代码中定义
+2.在java代码中定义
 
 @Override
 public boolean onTouchEvent(MotionEvent event) {
@@ -37,4 +37,4 @@ return super.onTouchEvent(event);
 } 
 去除RadioButton前面的圆点adioButton.setButtonDrawable(android.R.color.transparent);
 
-4.使用XML文件定义，在JAVA代码中使用 radioButton.setBackgroundResource(R.drawable.radio);调用 
+3.使用XML文件定义，在JAVA代码中使用 radioButton.setBackgroundResource(R.drawable.radio);调用 
